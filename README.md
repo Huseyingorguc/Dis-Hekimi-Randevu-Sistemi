@@ -50,7 +50,6 @@ Sistem içerisinde **Hasta**, **Diş Hekimi** ve **Yönetici** olmak üzere üç
 - [📸 Uygulama Ekran Görüntüleri](#-uygulama-ekran-görüntüleri)
 - [🚀 Kurulum](#kurulum)
 - [💡 Gelecekte Yapılabilecek Geliştirmeler](#gelecekte-yapilabilecek-gelistirmeler)
-- [👨‍💻 Geliştirici](#-geliştirici)
 ---
 
 # ✨ Genel Özellikler
