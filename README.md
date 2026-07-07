@@ -1,5 +1,10 @@
+<div align="center">
+
 # 🦷 Diş Hekimi Randevu Sistemi
 
+...
+
+</div>
 ### Modern, Rol Tabanlı Diş Kliniği Yönetim Sistemi
 
 C# Windows Forms ve Microsoft SQL Server kullanılarak geliştirilen kapsamlı bir diş kliniği otomasyon sistemi.
@@ -36,19 +41,16 @@ Sistem içerisinde **Hasta**, **Diş Hekimi** ve **Yönetici** olmak üzere üç
 
 # 📑 İçindekiler
 
-- [Proje Hakkında](#-proje-hakkında)
-- [Genel Özellikler](#-genel-özellikler)
-- [Hasta Modülü](#-hasta-modülü)
-- [Diş Hekimi Modülü](#-diş-hekimi-modülü)
-- [Yönetici Modülü](#-yönetici-modülü)
-- [Veritabanı ER Diyagramı](#️-veritabanı-er-diyagramı)
-- [Uygulama Ekran Görüntüleri](#-uygulama-ekran-görüntüleri)
-- [Kullanılan Teknolojiler](#️-kullanılan-teknolojiler)
-- [Proje Yapısı](#-proje-yapısı)
-- [Kurulum](#-kurulum)
-- [Gelecekte Yapılabilecek Geliştirmeler](#-gelecekte-yapılabilecek-geliştirmeler)
-- [Geliştirici](#-geliştirici)
-
+- [📖 Proje Hakkında](#-proje-hakkında)
+- [✨ Genel Özellikler](#-genel-özellikler)
+- [👤 Hasta Modülü](#-hasta-modülü)
+- [👨‍⚕️ Diş Hekimi Modülü](#dis-hekimi-modulu)
+- [👨‍💼 Yönetici Modülü](#yonetici-modulu)
+- [🗄️ Veritabanı ER Diyagramı](#er-diyagrami)
+- [📸 Uygulama Ekran Görüntüleri](#-uygulama-ekran-görüntüleri)
+- [🚀 Kurulum](#kurulum)
+- [💡 Gelecekte Yapılabilecek Geliştirmeler](#gelecekte-yapilabilecek-gelistirmeler)
+- [👨‍💻 Geliştirici](#-geliştirici)
 ---
 
 # ✨ Genel Özellikler
@@ -82,7 +84,7 @@ Hasta kullanıcıları aşağıdaki işlemleri gerçekleştirebilir.
 
 ---
 
-# 👨‍⚕️ Diş Hekimi Modülü
+<h1 id="dis-hekimi-modulu">👨‍⚕️ Diş Hekimi Modülü</h1>
 
 Diş hekimleri kendilerine ait panel üzerinden;
 
@@ -94,7 +96,7 @@ Diş hekimleri kendilerine ait panel üzerinden;
 
 ---
 
-# 👨‍💼 Yönetici Modülü
+<h1 id="yonetici-modulu">👨‍💼 Yönetici Modülü</h1>
 
 Yönetici paneli sistem üzerindeki tüm verileri merkezi olarak yönetmektedir.
 
@@ -106,11 +108,13 @@ Yönetici;
 - Ödeme kayıtlarını yönetme
 - Klinik genel verilerini görüntüleme
 
-işlemlerini gerçekleştirebilir./
-Resources/
-```
+işlemlerini gerçekleştirebilir.
 
-# 🚀 Kurulum
+
+
+---
+
+<h1 id="kurulum">🚀 Kurulum</h1>
 
 1. Repoyu klonlayın.
 2. SQL Server'da veritabanını geri yükleyin.
@@ -118,7 +122,7 @@ Resources/
 4. Gerekli NuGet paketlerini yükleyin.
 5. Visual Studio ile çalıştırın.
 
-# 💡 Gelecekte Yapılabilecek Geliştirmeler
+<h1 id="gelecekte-yapilabilecek-gelistirmeler">💡 Gelecekte Yapılabilecek Geliştirmeler</h1>
 
 - SMS/E-posta bildirimleri
 - Online ödeme
@@ -127,7 +131,7 @@ Resources/
 - Mobil uygulama desteği
 
 
-# 🗄️ Veritabanı ER Diyagramı
+<h1 id="er-diyagrami">🗄️ Veritabanı ER Diyagramı</h1>	
 
 Aşağıdaki diyagram sistemde kullanılan temel tablolar ve ilişkileri göstermektedir.
 
@@ -152,7 +156,7 @@ Aşağıdaki diyagram sistemde kullanılan temel tablolar ve ilişkileri göster
                              ▼
                        RANDEVULAR
                   ┌──────────────────┐
-                  │ RandevuID        │
+                  │ RandevuID        │     
                   │ HastaID          │
                   │ HekimID          │
                   │ HizmetID         │
