@@ -39,3 +39,23 @@ C:\Users\MSİ\Desktop\Masaüstü\Projelerim\Visual Studio Yedekler\Diş Hekimi R
 C:\Users\MSİ\Desktop\Masaüstü\Projelerim\Visual Studio Yedekler\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\obj\Debug\Di_ Heki.05828C9E.Up2Date
 C:\Users\MSİ\Desktop\Masaüstü\Projelerim\Visual Studio Yedekler\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\obj\Debug\Diş Hekimi Randevu Sistemi.exe
 C:\Users\MSİ\Desktop\Masaüstü\Projelerim\Visual Studio Yedekler\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\obj\Debug\Diş Hekimi Randevu Sistemi.pdb
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\bin\Debug\Diş Hekimi Randevu Sistemi.exe.config
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\bin\Debug\Diş Hekimi Randevu Sistemi.exe
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\bin\Debug\Diş Hekimi Randevu Sistemi.pdb
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\bin\Debug\Guna.UI2.dll
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\bin\Debug\System.CodeDom.dll
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\bin\Debug\System.CodeDom.xml
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\obj\Debug\Diş Hekimi Randevu Sistemi.csproj.AssemblyReference.cache
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\obj\Debug\Diş_Hekimi_Randevu_Sistemi.DisHekimiFormu.resources
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\obj\Debug\Diş_Hekimi_Randevu_Sistemi.Form1.resources
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\obj\Debug\Diş_Hekimi_Randevu_Sistemi.HastaFormu.resources
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\obj\Debug\Diş_Hekimi_Randevu_Sistemi.Kayıt_Ol.resources
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\obj\Debug\Diş_Hekimi_Randevu_Sistemi.Properties.Resources.resources
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\obj\Debug\Diş_Hekimi_Randevu_Sistemi.YoneticiFormu.resources
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\obj\Debug\Diş Hekimi Randevu Sistemi.csproj.GenerateResource.cache
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\obj\Debug\Diş Hekimi Randevu Sistemi.csproj.CoreCompileInputs.cache
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\obj\Debug\Di_ Heki.05828C9E.Up2Date
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\obj\Debug\Diş Hekimi Randevu Sistemi.exe
+C:\Users\Hüseyin\Documents\GitHub\Diş Hekimi Randevu Sistemi\Diş Hekimi Randevu Sistemi\obj\Debug\Diş Hekimi Randevu Sistemi.pdb

@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\H\u00FCseyin\\Documents\\GitHub\\Di\u015F Hekimi Randevu Sistemi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{884C95E8-39E3-4971-B163-A506E1FB5639}|Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi.csproj|c:\\users\\h\u00FCseyin\\documents\\github\\di\u015F hekimi randevu sistemi\\di\u015F hekimi randevu sistemi\\yoneticiformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{884C95E8-39E3-4971-B163-A506E1FB5639}|Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi.csproj|solutionrelative:di\u015F hekimi randevu sistemi\\yoneticiformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{884C95E8-39E3-4971-B163-A506E1FB5639}|Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi.csproj|c:\\users\\h\u00FCseyin\\documents\\github\\di\u015F hekimi randevu sistemi\\di\u015F hekimi randevu sistemi\\kay\u0131t ol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{884C95E8-39E3-4971-B163-A506E1FB5639}|Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi.csproj|solutionrelative:di\u015F hekimi randevu sistemi\\kay\u0131t ol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{884C95E8-39E3-4971-B163-A506E1FB5639}|Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi.csproj|c:\\users\\h\u00FCseyin\\documents\\github\\di\u015F hekimi randevu sistemi\\di\u015F hekimi randevu sistemi\\hastaformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{884C95E8-39E3-4971-B163-A506E1FB5639}|Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi.csproj|solutionrelative:di\u015F hekimi randevu sistemi\\hastaformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{884C95E8-39E3-4971-B163-A506E1FB5639}|Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi.csproj|c:\\users\\h\u00FCseyin\\documents\\github\\di\u015F hekimi randevu sistemi\\di\u015F hekimi randevu sistemi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{884C95E8-39E3-4971-B163-A506E1FB5639}|Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi.csproj|solutionrelative:di\u015F hekimi randevu sistemi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{884C95E8-39E3-4971-B163-A506E1FB5639}|Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi.csproj|c:\\users\\h\u00FCseyin\\documents\\github\\di\u015F hekimi randevu sistemi\\di\u015F hekimi randevu sistemi\\dishekimiformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{884C95E8-39E3-4971-B163-A506E1FB5639}|Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi.csproj|solutionrelative:di\u015F hekimi randevu sistemi\\dishekimiformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "YoneticiFormu.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Documents\\GitHub\\Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi\\YoneticiFormu.cs",
+              "RelativeDocumentMoniker": "Di\u015F Hekimi Randevu Sistemi\\YoneticiFormu.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Documents\\GitHub\\Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi\\YoneticiFormu.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Di\u015F Hekimi Randevu Sistemi\\YoneticiFormu.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T08:24:03.077Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Kay\u0131t Ol.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Documents\\GitHub\\Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi\\Kay\u0131t Ol.cs",
+              "RelativeDocumentMoniker": "Di\u015F Hekimi Randevu Sistemi\\Kay\u0131t Ol.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Documents\\GitHub\\Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi\\Kay\u0131t Ol.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Di\u015F Hekimi Randevu Sistemi\\Kay\u0131t Ol.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T08:23:59.182Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HastaFormu.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Documents\\GitHub\\Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi\\HastaFormu.cs",
+              "RelativeDocumentMoniker": "Di\u015F Hekimi Randevu Sistemi\\HastaFormu.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Documents\\GitHub\\Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi\\HastaFormu.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Di\u015F Hekimi Randevu Sistemi\\HastaFormu.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T08:23:56.094Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Documents\\GitHub\\Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi\\Form1.cs",
+              "RelativeDocumentMoniker": "Di\u015F Hekimi Randevu Sistemi\\Form1.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Documents\\GitHub\\Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Di\u015F Hekimi Randevu Sistemi\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T08:23:52.978Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DisHekimiFormu.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\H\u00FCseyin\\Documents\\GitHub\\Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi\\DisHekimiFormu.cs",
+              "RelativeDocumentMoniker": "Di\u015F Hekimi Randevu Sistemi\\DisHekimiFormu.cs",
+              "ToolTip": "C:\\Users\\H\u00FCseyin\\Documents\\GitHub\\Di\u015F Hekimi Randevu Sistemi\\Di\u015F Hekimi Randevu Sistemi\\DisHekimiFormu.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Di\u015F Hekimi Randevu Sistemi\\DisHekimiFormu.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T08:23:48.409Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
