@@ -174,7 +174,7 @@ Aşağıdaki diyagram sistemde kullanılan temel tablolar ve ilişkileri göster
 # 📸 Uygulama Ekran Görüntüleri
 ## 🔐 1. Giriş Ekranı
 
-Kullanıcıların **Hasta**, **Diş Hekimi** ve **Yönetici** rolleriyle sisteme güvenli şekilde giriş yaptığı ekrandır. "Beni Hatırla" özelliği sayesinde kullanıcı bilgileri yerel olarak saklanabilir.
+Kullanıcıların **Hasta**, **Diş Hekimi** ve **Yönetici** rolleriyle sisteme güvenli şekilde giriş yaptığı ekrandır. "Beni Hatırla" özelliği sayesinde kullanıcı bilgileri yerel olarak saklanabilir.Eğer üyeliği yoksa kayıt ol butonu ile kayıt olabilir.
 
 ![Giriş Ekranı](Screenshots/Giris_Ekrani.png)
 
@@ -182,7 +182,7 @@ Kullanıcıların **Hasta**, **Diş Hekimi** ve **Yönetici** rolleriyle sisteme
 
 ## 📝 2. Kullanıcı Kayıt
 
-Yeni hastaların sisteme kayıt oluşturduğu ekrandır. Kullanıcının temel bilgileri alınarak veritabanına güvenli şekilde kaydedilir.
+Yeni hasta/diş hekimi/yöneticilerin sisteme kayıt oluşturduğu ekrandır. Kullanıcının temel bilgileri alınarak veritabanına güvenli şekilde kaydedilir.
 
 ![Kullanıcı Kayıt](Screenshots/Kullanici_Kayit.png)
 
@@ -208,13 +208,13 @@ Hastanın oluşturduğu tüm randevuların tarih, saat, hekim ve durum bilgileri
 
 Bekleyen randevuların iptal edilmesini sağlayan ekrandır.
 
-![Randevu İptal](Screenshots/Hasta_Formu_(RandevuIptal).png)
+![Randevu İptal](Screenshots/Hasta_Formu_(Randevuİptal).png)
 
 ---
 
 ## 💳 6. Hasta Paneli - Ödeme
 
-Hastanın ödeme geçmişi ve mevcut ödeme bilgilerinin görüntülendiği ekrandır.
+Hastanın ödeme geçmişi ve mevcut ödeme bilgilerinin görüntülendiği ve yeni ödeme yapabildiği ekrandır.
 
 ![Ödeme](Screenshots/Hasta_Formu_(odeme).png)
 
